@@ -92,7 +92,7 @@ GPS is treated as supporting location information, not as proof of a violation.
 
 ## Project Links
 
-- **Live Prototype:**  [Open ManakSetu Prototype](https://manaksetu-b388xi6l8-aryan2006choudhary-9873.vercel.app)
+- **Live Prototype:**  [Open ManakSetu Prototype](https://manaksetu-ipcmagvrw-aryan2006choudhary-9873.vercel.app/)
 - **Project Demonstration Video:** [Watch ManakSetu Demo](https://youtu.be/3JTCsRi566I?si=NYlVc6gWP0ATm15S)
 - **Project Report:** [View Project Report](docs/ManakSetu_SIH_Project_Report.pdf)
 - **Presentation PDF:** [View SIH Presentation](docs/MANAKSETU_pdf.pdf)
